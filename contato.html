@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box;}
+        body {font-family: Arial, sans-serif; height: 100vh; display: flex; flex-direction: column;}
+        header {background-color: #ff6f91; color: white; text-align: center; padding: 20px;}
+        nav {background-color: #f99aaa; padding: 10px; text-align: center;}
+        nav a {margin: 0 15px; text-decoration: none; font-weight: bold; color: #006400;}
+        nav a:hover {color: #ff6f91;}
+        main {flex: 1; padding: 20px; background-color: #ffffc5; text-align: center;}
+        form {background: #fff; padding: 20px; border-radius: 10px; display: inline-block;}
+        input, textarea {width: 100%; margin: 10px 0; padding: 8px;}
+        input[type="submit"] {background-color: #006400; border: none; font-weight: bold; cursor: pointer;}
+        input[type="submit"]:hover {background-color: #ff6f91; color: white;}
+        footer {background-color: #ff6f91; color: white; text-align: center; padding: 15px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contato</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="carrinho.html">Carrinho</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="contato.html">Contato</a>
+
+    </nav>
+
+    <main>
+        <form>
+            <label>Nome:<br><input type="text" name="nome" required></label><br>
+            <label>Email:<br><input type="email" name="email" required></label><br>
+            <label>Telefone:<br><input type="tel" name="telefone"></label><br>
+            <label>Mensagem:<br><textarea name="mensagem" rows="5"></textarea></label><br>
+            <input type="submit" value="Enviar">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Floriane</p>
+    </footer>
+</body>
+</html>

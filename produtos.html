@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Produtos - Floriane</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box;}
+        body {font-family: Arial, sans-serif; height: 100vh; display: flex; flex-direction: column;}
+        header {background-color: #ff6f91; color: white; text-align: center; padding: 20px;}
+        nav {background-color: #f99aaa; padding: 10px; text-align: center;}
+        nav a {margin: 0 15px; text-decoration: none; font-weight: bold; color: #006400;}
+        nav a:hover {color: #ff6f91;}
+        main {flex: 1; padding: 20px; background-color:  #ffffc5;}
+        table {width: 90%; margin: auto; border-collapse: collapse;}
+        th, td {
+            border: 2px solid #ff6f91;
+            padding: 15px;
+            text-align: center;
+        }
+        th {background-color: #ff6f91; color: #006400;}
+        td img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover; /* mantém o enquadramento */
+            border-radius: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        footer {background-color: #ff6f91; color: white; text-align: center; padding: 15px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Nossos Produtos</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="carrinho.html">Carrinho</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <main>
+        <table>
+            <tr>
+                <th>Buquês</th>
+                <th>Produto</th>
+                <th>Descrição</th>
+                <th>Preço</th>
+            </tr>
+            <tr>
+                <td><img src="rosas.png" alt="Buquê de Rosas"></td>
+                <td>Buquê de Rosas</td>
+                <td>8 rosas vermelhas frescas</td>
+                <td>R$ 80,00</td>
+            </tr>
+            <tr>
+                <td><img src="orquidea.png" alt="Orquídea"></td>
+                <td>Orquídea</td>
+                <td>Buquê de orquídeas rosas</td>
+                <td>R$ 95,00</td>
+            </tr>
+            <tr>
+                <td><img src="Girassol.png" alt="Girassol"></td>
+                <td>Girassol</td>
+                <td>Arranjo com 8 girassóis</td>
+                <td>R$ 70,00</td>
+            </tr>
+            <tr>
+                <td><img src="lirio.png" alt="Lírio"></td>
+                <td>Lírio</td>
+                <td>Buquê com lírios brancos e rosas</td>
+                <td>R$ 85,00</td>
+            </tr>
+            <tr>
+                <td><img src="tulipa.png" alt="Tulipa"></td>
+                <td>Tulipas</td>
+                <td>Arranjo com tulipas rosas</td>
+                <td>R$ 90,00</td>
+            </tr>
+            <tr>
+                <td><img src="margarida.png" alt="Margaridas"></td>
+                <td>Margaridas</td>
+                <td>Buquê de margaridas</td>
+                <td>R$ 60,00</td>
+            </tr>
+        
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Floriane</p>
+    </footer>
+</body>
+</html>
